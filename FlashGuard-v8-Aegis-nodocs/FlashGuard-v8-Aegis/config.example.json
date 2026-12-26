@@ -1,0 +1,26 @@
+{
+  "Mode": "cloak",
+  "KillAt": 85,
+  "HighConfidence": 65,
+  "CloakAt": 40,
+  "WarmupSeconds": 15,
+  "CooldownSeconds": 30,
+  "ReadClipboard": false,
+  "PreCloakEnabled": true,
+  "MaxTreeDepth": 8,
+  "DashboardRefreshMs": 1000,
+  "AllowProcessNames": [
+    "windowsterminal",
+    "code",
+    "devenv",
+    "explorer",
+    "openconsole"
+  ],
+  "AllowPaths": [],
+  "SuppressRules": [],
+  "TrustedPublishers": [
+    "Microsoft Corporation",
+    "Microsoft Windows",
+    "Microsoft Windows Publisher"
+  ]
+}
